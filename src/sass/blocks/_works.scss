@@ -1,12 +1,18 @@
 @use "/src/sass/base/variables" as *;
 
 .works {
-  padding-bottom: 80px;
+  padding: 80px 0;
   &__swiper {
     padding-top: 80px;
   }
   &__wrapper {
     padding-bottom: 50px;
+  }
+
+  &__item {
+    img {
+      width: 100%;
+    }
   }
 }
 
@@ -16,9 +22,51 @@
     height: 10px;
     background-color: $dark;
     border-radius: 0;
-    opacity: none;
+    opacity: 1;
+    -webkit-tap-highlight-color: transparent;
     &-active {
       background-color: $ceramic;
+    }
+  }
+
+  &-button-next,
+  &-button-prew {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .works {
+    &__item {
+      img {
+        display: block;
+        margin: 0 auto;
+        width: 400px;
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .works {
+    &__next,
+    &__prev {
+      display: flex;
+      position: static;
+      margin: 0;
+      color: $dark;
+      width: 13px;
+      height: 21px;
+      font-size: bold;
+    }
+    &__swiper {
+      width: 1270px;
+      margin-inline: auto;
+    }
+    &__kill-me-pls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
     }
   }
 }

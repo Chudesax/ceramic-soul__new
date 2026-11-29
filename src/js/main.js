@@ -18,6 +18,11 @@ const swiper = new Swiper(".swiper", {
 
   pagination: {
     el: ".swiper-pagination",
+    clickable: true,
+  },
+  navigation: {
+    nextEl: ".works__next",
+    prevEl: ".works__prev",
   },
   breakpoints: {
     // when window width is >= 1200px
@@ -27,6 +32,8 @@ const swiper = new Swiper(".swiper", {
     },
     1920: {
       spaceBetween: 35,
+      slidesPerView: 3,
     },
   },
+  modules: [Navigation, Pagination],
 });
