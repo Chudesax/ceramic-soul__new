@@ -30,3 +30,15 @@
     color: $ui-disabled;
   }
 }
+
+.btn-submit {
+  @include button;
+  width: 90px;
+  height: 40px;
+  border-color: $light;
+  color: $light;
+  &:active {
+    color: $ui-disabled;
+    border-color: $ui-disabled;
+  }
+}
