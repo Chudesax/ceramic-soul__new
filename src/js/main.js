@@ -40,16 +40,17 @@ const swiper = new Swiper(".swiper", {
 
 const burger = document.querySelector(".burger");
 const burgerMenu = document.querySelector(".header__menu");
+
 console.log(burgerMenu);
 
 burger.addEventListener("click", () => {
   burgerMenu.classList.add("header__menu_active");
-  console.log(`click`);
+  document.body.style.overflow = "hidden";
 });
 
 const burgerClose = document.querySelector(".header__menu-close");
 
 burgerClose.addEventListener("click", () => {
   burgerMenu.classList.remove("header__menu_active");
-  console.log(`click`);
+  document.body.style.overflow = "";
 });
